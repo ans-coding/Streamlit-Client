@@ -1,0 +1,12 @@
+[[agents]]
+id = "chinook"
+name = "Chinook Database Agent"
+url = "http://127.0.0.1:9999"
+description = "Answers natural-language questions about the Chinook music store."
+
+# Add more A2A agents by appending another [[agents]] block:
+# [[agents]]
+# id = "another-agent"
+# name = "Another Agent"
+# url = "http://127.0.0.1:10000"
+# description = "What this agent can do."

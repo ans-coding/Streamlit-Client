@@ -1,0 +1,15 @@
+[project]
+name = "streamlit-a2a-client"
+version = "2.0.0"
+description = "A2A-enabled Streamlit client with a Chinook database agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "a2a-sdk[http-server]>=1.0,<2.0",
+    "httpx>=0.28",
+    "streamlit>=1.58",
+    "conversational-database-agent",
+]
+
+[tool.uv.sources]
+conversational-database-agent = { path = "../../Conversational-Database-Agent", editable = true }

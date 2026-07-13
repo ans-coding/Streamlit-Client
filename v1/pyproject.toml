@@ -1,0 +1,13 @@
+[project]
+name = "streamlit-client"
+version = "0.1.0"
+description = "Streamlit interface for the Conversational Database Agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.58",
+    "conversational-database-agent",
+]
+
+[tool.uv.sources]
+conversational-database-agent = { path = "../../Conversational-Database-Agent", editable = true }
